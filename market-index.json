@@ -306,12 +306,12 @@
       },
       "versions": [
         {
-          "version": "0.1.8",
-          "publishTimestamp": 1795662219,
+          "version": "0.1.9",
+          "publishTimestamp": 1795694558,
           "source": {
             "type": "git",
             "url": "https://github.com/doraasn/dsh-session-meta.git",
-            "commit": "a9713ad33d6bb227edd8adb6416897e1e9fe9e26"
+            "commit": "69821c9ed17cb7861bfe5e3d8e9d562e47253ffe"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
