@@ -28,18 +28,7 @@ const ALLOW_NPM_SOURCE = false
 
 /** 每个插件的展示信息（仓库名 -> 索引条目元数据）。新增插件在这里加一项即可。 */
 const PLUGINS = [
-  {
-    repo: 'doraasn/dsh-digital-twin',
-    title: { zh: '数字分身', en: 'Digital Twin' },
-    description: {
-      zh: '把一台 DSH 变成服务端或客户端：整页 UI 里生成配对码、按设备授权读写目录、与分身对话（工具调用与结果折叠、思维链不显示）。两个角色可同时启用。',
-      en: 'Turn a DSH into a hub or a client node: a full-page UI for pairing codes, per-device read/write permissions and conversation with the twin (tool-call cards, no chain-of-thought). Both roles can run at once.',
-    },
-    category: 'remote',
-    labels: ['full-page', 'pairing', 'no-deps'],
-    keywords: ['digital-twin', 'remote', 'relay', 'hub', 'pairing'],
-    added: 1796380000,
-  },
+,
 
   {
     repo: 'doraasn/dsh-quota-board',
