@@ -147,52 +147,6 @@
       ]
     },
     {
-      "name": "dsh-digital-twin",
-      "title": {
-        "zh": "数字分身",
-        "en": "Digital Twin"
-      },
-      "description": {
-        "zh": "把一台 DSH 变成服务端或客户端：整页 UI 里生成配对码、按设备授权读写目录、与分身对话（工具调用与结果折叠、思维链不显示）。两个角色可同时启用。",
-        "en": "Turn a DSH into a hub or a client node: a full-page UI for pairing codes, per-device read/write permissions and conversation with the twin (tool-call cards, no chain-of-thought). Both roles can run at once."
-      },
-      "icon": "https://raw.githubusercontent.com/doraasn/dsh-digital-twin/main/icon.svg",
-      "author": "Y77H",
-      "homepage": "https://github.com/doraasn/dsh-digital-twin",
-      "repository": {
-        "url": "https://github.com/doraasn/dsh-digital-twin"
-      },
-      "metadata": {
-        "category": "remote",
-        "keywords": [
-          "digital-twin",
-          "remote",
-          "relay",
-          "hub",
-          "pairing"
-        ],
-        "labels": [
-          "full-page",
-          "pairing",
-          "no-deps"
-        ],
-        "sortKeys": {
-          "added": 1796380000
-        }
-      },
-      "versions": [
-        {
-          "version": "0.3.0",
-          "publishTimestamp": 1796368392,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/doraasn/dsh-digital-twin.git",
-            "commit": "c42b2b73459ca7eb78151ad12136c1e909dd675e"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-mobile-control",
       "title": {
         "zh": "移动控制",
