@@ -45,6 +45,12 @@
           "zh": "设置增强",
           "en": "Settings"
         }
+      },
+      "remote": {
+        "title": {
+          "zh": "远程与分身",
+          "en": "Remote & twin"
+        }
       }
     },
     "labels": {
@@ -70,6 +76,18 @@
         "title": {
           "zh": "零依赖",
           "en": "Zero dependency"
+        }
+      },
+      "full-page": {
+        "title": {
+          "zh": "整页 UI",
+          "en": "Full page"
+        }
+      },
+      "pairing": {
+        "title": {
+          "zh": "配对",
+          "en": "Pairing"
         }
       }
     },
