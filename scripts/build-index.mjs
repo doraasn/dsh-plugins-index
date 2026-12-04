@@ -28,7 +28,6 @@ const ALLOW_NPM_SOURCE = false
 
 /** 每个插件的展示信息（仓库名 -> 索引条目元数据）。新增插件在这里加一项即可。 */
 const PLUGINS = [
-,
 
   {
     repo: 'doraasn/dsh-quota-board',
