@@ -156,6 +156,7 @@ const CATEGORIES = {
   chat: { title: { zh: '会话与对话', en: 'Chat' } },
   monitor: { title: { zh: '监控与观测', en: 'Monitoring' } },
   settings: { title: { zh: '设置增强', en: 'Settings' } },
+  remote: { title: { zh: '远程与分身', en: 'Remote & twin' } },
 }
 
 const LABELS = {
@@ -163,6 +164,8 @@ const LABELS = {
   sidebar: { title: { zh: '侧栏', en: 'Sidebar' } },
   webdav: { title: { zh: 'WebDAV', en: 'WebDAV' } },
   'no-deps': { title: { zh: '零依赖', en: 'Zero dependency' } },
+  'full-page': { title: { zh: '整页 UI', en: 'Full page' } },
+  pairing: { title: { zh: '配对', en: 'Pairing' } },
 }
 
 async function api(path_) {
