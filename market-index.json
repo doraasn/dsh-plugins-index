@@ -227,12 +227,12 @@
       },
       "versions": [
         {
-          "version": "0.12.14",
-          "publishTimestamp": 1795075386,
+          "version": "0.12.15",
+          "publishTimestamp": 1796381565,
           "source": {
             "type": "git",
             "url": "https://github.com/doraasn/dsh-quota-board.git",
-            "commit": "c42d23461ae65c8299e82c7e6da60961893a1c70"
+            "commit": "f372ee6b9b6bbca5378c86be207fe1b06f787cef"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
