@@ -28,6 +28,19 @@ const ALLOW_NPM_SOURCE = false
 
 /** 每个插件的展示信息（仓库名 -> 索引条目元数据）。新增插件在这里加一项即可。 */
 const PLUGINS = [
+  {
+    repo: 'doraasn/dsh-mcp-lazy',
+    title: { zh: '懒加载 MCP 网关', en: 'MCP Lazy Gateway' },
+    description: {
+      zh: '一个稳定的代理工具代替 N 个 tool schema：MCP 服务器首次用到才连接、空闲自动退出，元数据缓存到磁盘。宿主插件，无界面。',
+      en: 'One stable proxy tool instead of N tool schemas: MCP servers connect on first use and idle out, metadata cached to disk. Host-only, no UI.',
+    },
+    category: 'mcp',
+    labels: ['mcp', 'gateway', 'host-only'],
+    keywords: ['mcp', 'gateway', 'lazy', 'tokens', 'context'],
+    added: 1797200000,
+  },
+
 
   {
     repo: 'doraasn/dsh-quota-board',
