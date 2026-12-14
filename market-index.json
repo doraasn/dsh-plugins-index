@@ -147,6 +147,52 @@
       ]
     },
     {
+      "name": "dsh-mcp-lazy",
+      "title": {
+        "zh": "懒加载 MCP 网关",
+        "en": "MCP Lazy Gateway"
+      },
+      "description": {
+        "zh": "一个稳定的代理工具代替 N 个 tool schema：MCP 服务器首次用到才连接、空闲自动退出，元数据缓存到磁盘。宿主插件，无界面。",
+        "en": "One stable proxy tool instead of N tool schemas: MCP servers connect on first use and idle out, metadata cached to disk. Host-only, no UI."
+      },
+      "icon": "https://raw.githubusercontent.com/doraasn/dsh-mcp-lazy/main/icon.svg",
+      "author": "Y77H",
+      "homepage": "https://github.com/doraasn/dsh-mcp-lazy",
+      "repository": {
+        "url": "https://github.com/doraasn/dsh-mcp-lazy"
+      },
+      "metadata": {
+        "category": "mcp",
+        "keywords": [
+          "mcp",
+          "gateway",
+          "lazy",
+          "tokens",
+          "context"
+        ],
+        "labels": [
+          "mcp",
+          "gateway",
+          "host-only"
+        ],
+        "sortKeys": {
+          "added": 1797200000
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1797253074,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/doraasn/dsh-mcp-lazy.git",
+            "commit": "f8589355de0ba963739d205a260c79c8b0b8c963"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-mobile-control",
       "title": {
         "zh": "移动控制",
