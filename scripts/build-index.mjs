@@ -29,6 +29,19 @@ const ALLOW_NPM_SOURCE = false
 /** 每个插件的展示信息（仓库名 -> 索引条目元数据）。新增插件在这里加一项即可。 */
 const PLUGINS = [
   {
+    repo: 'doraasn/dsh-task-ping',
+    title: { zh: '任务结束通知', en: 'Task End Notifications' },
+    description: {
+      zh: '会话在后台结束时发送系统通知，支持提示音开关、权限引导与测试通知。',
+      en: 'Send a system notification when a session finishes in the background, with a chime toggle, permission guidance and a test notification.',
+    },
+    category: 'settings',
+    labels: ['no-deps', 'notify'],
+    keywords: ['notify', 'notification', 'task', 'turn-end', 'desktop'],
+    added: 1797891200,
+  },
+
+  {
     repo: 'doraasn/dsh-mcp-lazy',
     title: { zh: '懒加载 MCP 网关', en: 'MCP Lazy Gateway' },
     description: {
