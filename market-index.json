@@ -533,6 +533,54 @@
       ]
     },
     {
+      "name": "dsh-task-ping",
+      "title": {
+        "zh": "任务结束通知",
+        "en": "Task End Notifications"
+      },
+      "description": {
+        "zh": "会话在后台结束时发送系统通知，支持提示音开关、权限引导与测试通知。",
+        "en": "Send a system notification when a session finishes in the background, with a chime toggle, permission guidance and a test notification."
+      },
+      "icon": "https://raw.githubusercontent.com/doraasn/dsh-task-ping/main/icon.svg",
+      "author": "Y77H",
+      "homepage": "https://github.com/doraasn/dsh-task-ping",
+      "repository": {
+        "url": "https://github.com/doraasn/dsh-task-ping"
+      },
+      "metadata": {
+        "category": "settings",
+        "keywords": [
+          "notify",
+          "notification",
+          "task",
+          "turn-end",
+          "desktop"
+        ],
+        "labels": [
+          "no-deps",
+          "notify"
+        ],
+        "sortKeys": {
+          "added": 1797891200
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797946530,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/doraasn/dsh-task-ping.git",
+            "commit": "44dcdee683e2418521465e9b2088cfd81ebda5cb"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-web-chat",
       "title": {
         "zh": "聊天",
