@@ -567,12 +567,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1797946530,
+          "version": "0.1.1",
+          "publishTimestamp": 1797990523,
           "source": {
             "type": "git",
             "url": "https://github.com/doraasn/dsh-task-ping.git",
-            "commit": "44dcdee683e2418521465e9b2088cfd81ebda5cb"
+            "commit": "9cea68faf700c807edd81329ff077ac432dc32c4"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
