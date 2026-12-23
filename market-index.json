@@ -51,6 +51,12 @@
           "zh": "远程与分身",
           "en": "Remote & twin"
         }
+      },
+      "mcp": {
+        "title": {
+          "zh": "MCP 与工具",
+          "en": "MCP & tools"
+        }
       }
     },
     "labels": {
@@ -88,6 +94,30 @@
         "title": {
           "zh": "配对",
           "en": "Pairing"
+        }
+      },
+      "mcp": {
+        "title": {
+          "zh": "MCP",
+          "en": "MCP"
+        }
+      },
+      "gateway": {
+        "title": {
+          "zh": "网关",
+          "en": "Gateway"
+        }
+      },
+      "host-only": {
+        "title": {
+          "zh": "仅宿主",
+          "en": "Host only"
+        }
+      },
+      "notify": {
+        "title": {
+          "zh": "通知",
+          "en": "Notifications"
         }
       }
     },

@@ -171,6 +171,7 @@ const CATEGORIES = {
   monitor: { title: { zh: '监控与观测', en: 'Monitoring' } },
   settings: { title: { zh: '设置增强', en: 'Settings' } },
   remote: { title: { zh: '远程与分身', en: 'Remote & twin' } },
+  mcp: { title: { zh: 'MCP 与工具', en: 'MCP & tools' } },
 }
 
 const LABELS = {
@@ -180,6 +181,10 @@ const LABELS = {
   'no-deps': { title: { zh: '零依赖', en: 'Zero dependency' } },
   'full-page': { title: { zh: '整页 UI', en: 'Full page' } },
   pairing: { title: { zh: '配对', en: 'Pairing' } },
+  mcp: { title: { zh: 'MCP', en: 'MCP' } },
+  gateway: { title: { zh: '网关', en: 'Gateway' } },
+  'host-only': { title: { zh: '仅宿主', en: 'Host only' } },
+  notify: { title: { zh: '通知', en: 'Notifications' } },
 }
 
 async function api(path_) {
